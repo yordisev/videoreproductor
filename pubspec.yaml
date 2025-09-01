@@ -1,0 +1,38 @@
+name: videoreproductor
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.8.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  video_player: ^2.8.1
+  
+  # Permisos - versión más reciente y compatible
+  permission_handler: ^11.1.0
+  
+  # File system
+  path_provider: ^2.1.1
+  
+  # UI components
+  flutter_staggered_grid_view: ^0.7.0
+  
+  # Share functionality
+  share_plus: ^7.2.1
+  
+  # Video thumbnails
+  video_thumbnail: ^0.5.3
+  
+  # Date formatting
+  intl: ^0.19.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
